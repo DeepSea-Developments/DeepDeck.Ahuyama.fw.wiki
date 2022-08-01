@@ -1,5 +1,5 @@
 [[Home|Home]]
-# Confirgure DeepDeck
+# Configure DeepDeck
 
 As DeepDeck is OpenSource you can change anything about it. On this page, you will see the basic functionalities, regarding layers, key binding, macros, and knobs.
 
