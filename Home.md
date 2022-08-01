@@ -2,7 +2,7 @@
 
 Welcome to DeepDeck wiki page. Here you can find how to configure the DeepDeck to fit your needs, as well as how to guide yourself through the code so you are able to configure it by yourself, and even contribute to the project :) 
 
-[[https://i.imgur.com/FYsfWqg.jpeg|width=400px]]
+![](https://i.imgur.com/FYsfWqg.jpeg)
 
 ## Getting started
 
