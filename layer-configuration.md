@@ -1,3 +1,4 @@
+[[Back| deepdeck-configuration]]
 # Layer configurations
 
 DeepDeck consists of 4x4 mechanical keys. A specific configuration of those 16 keys is called a layer. By default there are 3 layers, but you can have more.
