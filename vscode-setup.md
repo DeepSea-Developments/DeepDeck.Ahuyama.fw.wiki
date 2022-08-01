@@ -1,3 +1,4 @@
+[[Home|Home]]
 # Environment Setup
 
 To program and modify DeepDeck, you need to install VSCode, install the esp32 plugin, and download the repository.
