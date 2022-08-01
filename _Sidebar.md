@@ -1,4 +1,7 @@
 [[Home|Home]]
-> [[Environment Setup|vscode-setup]]
-- asd
-- asd
+* [[Environment Setup|vscode-setup]]
+* [[Configuration|deepdeck-configuration]]
+    * [[Layer Configuration|layer-configuration]]
+    * [[Macro configuration|macro-configuration]]
+    * [[Knob configuration|knob-configuration]]
+* [[Known issues|known-issues]]
