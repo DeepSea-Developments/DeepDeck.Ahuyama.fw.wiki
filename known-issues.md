@@ -1,3 +1,4 @@
+[[Home|Home]]
 # Known Issues
 
 Here is a list of known issues:
